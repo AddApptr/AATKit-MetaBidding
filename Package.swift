@@ -20,8 +20,8 @@ let package = Package(
     ],
     dependencies: [
         // Mark: Dependencies Begin
-        .package(url: "https://github.com/AddApptr/AATKit.git", exact: "3.19.0-beta1"),
-        .package(url: "https://github.com/AddApptr/AATKit-GraviteRTB.git", exact: "3.19.0-beta1"),
+        .package(url: "https://github.com/AddApptr/AATKit.git", exact: "3.19.0"),
+        .package(url: "https://github.com/AddApptr/AATKit-GraviteRTB.git", exact: "3.19.0"),
         // Mark: Dependencies End
     ],
     // Mark: Targets
@@ -40,13 +40,13 @@ let package = Package(
         // Mark: Binary Targets
         .binaryTarget(
             name: "AATMetaBiddingAdapter",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0-beta1/AATMetaBiddingAdapter.zip",
-            checksum: "80c59ff32166bda68110c84f83bc49ce92f82196a2d79c7e87d8316b60c27a8f"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0/AATMetaBiddingAdapter.zip",
+            checksum: "a2f3a2fd11d4470e1446d84117489841d36fa7851c5a2f958cf5c1d0481e0464"
         ),
         .binaryTarget(
             name: "AATFBAudienceNetwork",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0-beta1/FBAudienceNetwork.zip",
-            checksum: "6336d90de8798ab0eecabd28875ddea665120b4547d621bc57707a6529aca0af"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0/FBAudienceNetwork.zip",
+            checksum: "4863ef6d37cb457e3262928662eb449bda577fba8b372a11fb4d52a3e1acf629"
         ),
     ]
 )
